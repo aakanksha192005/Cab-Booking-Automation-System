@@ -1,0 +1,127 @@
+{
+    "queries": [
+        {
+            "tag": "greeting",
+            "patterns": [
+                "hello",
+                "hi",
+                "hey",
+                "good morning",
+                "good evening",
+                "good afternoon",
+                "varanasi",
+                "python -u \"d:\\chatbot_cab_booking_automate_final\\main.py\""
+            ],
+            "responses": [
+                "Hello! How can I help you",
+                "Hi"
+            ]
+        },
+        {
+            "tag": "booking",
+            "patterns": [
+                "book a cab from",
+                "book a cab",
+                "want to book a cab",
+                "can you book a cab",
+                "book the cab",
+                "cab booking",
+                "i want to book a cab from",
+                "book s cab",
+                "booking a cab"
+            ],
+            "responses": [
+                "Yes, i can help you with this \n Tell me the pickup and drop location"
+            ]
+        },
+        {
+            "tag": "fare_inquiry",
+            "patterns": [
+                "I want to know fare price for",
+                "fare for ",
+                "can you tell me price for cab booking",
+                "price for cab",
+                "tell me price for ",
+                "cost of cab for",
+                "fare for",
+                "pice for cab",
+                "i want to know price for"
+            ],
+            "responses": [
+                "Let me calculate the fare for {pickup} to {drop}"
+            ]
+        },
+        {
+            "tag": "distance_inquiry",
+            "patterns": [
+                "what is distance",
+                "how far",
+                "distance",
+                "tell me distance",
+                "what is distance"
+            ],
+            "responses": [
+                "Yes, sure lets calculate"
+            ]
+        },
+        {
+            "tag": "fare_rules",
+            "patterns": [
+                "what is charges per km",
+                "what is fare",
+                "what is the charge",
+                "what is the price",
+                "tell me fare",
+                "tell me prie",
+                "what is fair"
+            ],
+            "responses": [
+                "Charge is 10rs per km per person"
+            ]
+        },
+        {
+            "tag": "thanks",
+            "patterns": [
+                "Thanks for help",
+                "it is great help",
+                "thanks to help me",
+                "thank you so much",
+                "youare great",
+                "you are best",
+                "why are you",
+                "no you",
+                "thanks"
+            ],
+            "responses": [
+                "Welcome, its my pleasure"
+            ]
+        },
+        {
+            "tag": "help",
+            "patterns": [
+                "Help",
+                "Help me",
+                "assist me",
+                "what can you do",
+                "can you help me"
+            ],
+            "responses": [
+                "Yeah sure",
+                "it will be great",
+                "Sure"
+            ]
+        },
+        {
+            "tag": "me",
+            "patterns": [
+                "who",
+                "who are you",
+                "what is your name"
+            ],
+            "responses": [
+                "I am a cab booking chatbot",
+                "i am a chatbot"
+            ]
+        }
+    ]
+}

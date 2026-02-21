@@ -1,0 +1,87 @@
+{
+    "cabs": [
+        {
+            "id": "cab1",
+            "number": "1001",
+            "pickup": "varanasi",
+            "drop": "jaunpur",
+            "fare": 10,
+            "driver": "Ram",
+            "dates_booked": [
+                "2025-09-13"
+            ]
+        },
+        {
+            "id": "cab2",
+            "number": "1002",
+            "pickup": "varanasi",
+            "drop": "jaunpur",
+            "fare": 9,
+            "driver": "Shyam",
+            "dates_booked": []
+        },
+        {
+            "id": "cab3",
+            "number": "1003",
+            "pickup": "varanasi",
+            "drop": "jaunpur",
+            "fare": 11,
+            "driver": "Mohan",
+            "dates_booked": []
+        },
+        {
+            "id": "cab4",
+            "number": "1004",
+            "pickup": "varanasi",
+            "drop": "prayagraj",
+            "fare": 9,
+            "driver": "Golu",
+            "dates_booked": []
+        },
+        {
+            "id": "cab5",
+            "number": "1005",
+            "pickup": "varanasi",
+            "drop": "prayagraj",
+            "fare": 8,
+            "driver": "Shivam",
+            "dates_booked": []
+        },
+        {
+            "id": "cab6",
+            "number": "1006",
+            "pickup": "varanasi",
+            "drop": "prayagraj",
+            "fare": 10,
+            "driver": "Vikas",
+            "dates_booked": []
+        },
+        {
+            "id": "cab7",
+            "number": "1007",
+            "pickup": "varanasi",
+            "drop": "mirjapur",
+            "fare": 12,
+            "driver": "Bhola",
+            "dates_booked": []
+        },
+        {
+            "id": "cab8",
+            "number": "1008",
+            "pickup": "varanasi",
+            "drop": "mirjapur",
+            "fare": 13,
+            "driver": "Rakesh",
+            "dates_booked": []
+        },
+        {
+            "id": "cab9",
+            "number": "1009",
+            "pickup": "varanasi",
+            "drop": "mirjapur",
+            "fare": 12,
+            "driver": "Aakash",
+            "dates_booked": []
+        }
+    ]
+}

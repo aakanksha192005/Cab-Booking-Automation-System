@@ -1,0 +1,6 @@
+geopy
+scikit-learn
+
+
+# Execute below command in terminal to install all dependecy
+# pip install -r requirements.txt
